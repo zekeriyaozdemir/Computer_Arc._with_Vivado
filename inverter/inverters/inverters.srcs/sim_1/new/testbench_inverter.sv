@@ -2,8 +2,8 @@
 
 module testbench_inverter;
 
-    logic [3:0] a;
-    logic [3:0] y;
+    logic [7:0] a;
+    logic [7:0] y;
 
     inverterFourBit DUT (
         .a(a),
@@ -11,9 +11,9 @@ module testbench_inverter;
     );
     
     initial begin
-        a = 4'b0000;
+        a = 8'b0000_0000;
         #10;
-        a = 4'b0101;
+        a = 8'b0101_1111;
         #10;
         
         $finish;
