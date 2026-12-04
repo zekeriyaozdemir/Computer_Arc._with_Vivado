@@ -1,9 +1,9 @@
 `timescale 1ns / 1ps
 
-
 module tb_eachBitOp();
     
-    logic [7:0] A,P;
+    logic [31:0] A;
+    logic P;
 
     eachBitOperate DUT (
         .A(A),
@@ -12,9 +12,11 @@ module tb_eachBitOp();
     
     initial begin
     
-        A = 8'b1111_1111;
+        A = 32'hFFFF;
         #10;
-        A = 8'b1111_1110;
+        A = 32'hAAAA;
+        #10;
+        A = 32'hEAFF;
         #10;
         
         $finish;
