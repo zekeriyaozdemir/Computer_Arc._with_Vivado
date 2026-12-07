@@ -47,8 +47,19 @@ module tb_full_adder;
     end
     
     //Result cheacker
-    task CHECK_RESULT(input logic expected_S, input logic expected_Cout);    
-    // complete with checking states...       
+    task CHECK_RESULT(input logic expected_S, input logic expected_Cout);
+            begin
+                $display("%b %b %b | %b %b", in_1, in_2, Cin, S, Cout);
+                
+                if(S != expected_S || Cout != expected_Cout)
+                    begin
+                        $error("TEST FAILED!");
+                    end
+                else
+                    begin
+                        $display("TEST PASSED!");
+                    end 
+            end            
     endtask
 
 endmodule
