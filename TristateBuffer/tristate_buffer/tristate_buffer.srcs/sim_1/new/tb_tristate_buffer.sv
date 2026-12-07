@@ -3,8 +3,8 @@
 module tb_tristate_buffer;
 
     logic [3:0] A;     //testbench 4-bit input 
-    logic en;    //enable pin or bit   
-    logic Y;     //testbench output
+    logic en;          //enable pin or bit   
+    logic [3:0] Y;     //testbench output
     
     tristate_buffer DUT(
         .in_a(A),
@@ -15,13 +15,13 @@ module tb_tristate_buffer;
     initial begin
         A = 4'b1010;    en = 0;
         #10;
-        CHECK_STATE(4'bz);
+        CHECK_STATE(4'bzzzz);
         A = 4'b1001;    en = 1;
         #10;
         CHECK_STATE(4'b1001);
         A = 4'b1000;    en = 0;
         #10;
-        CHECK_STATE(4'bz);
+        CHECK_STATE(4'bzzzz);
         A = 4'b1011;    en = 1;
         #10;
         CHECK_STATE(4'b1011);
@@ -35,13 +35,13 @@ module tb_tristate_buffer;
     task CHECK_STATE(input logic [3:0] expected_Y);
         begin
             $display("INPUT: %b     ENABLE:%b", A, en);
-            if(Y == expected_Y)
+            if(Y === expected_Y)
                 begin
                     $display("TEST ACCOMPLISHED!");
                 end
             else
                 begin
-                    $display("TEST FAILED!");
+                    $error("TEST FAILED!");
                 end
         end
     endtask
