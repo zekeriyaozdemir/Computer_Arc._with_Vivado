@@ -5,4 +5,5 @@ module mux2(input logic  [3:0] A, B,
             output logic [3:0] Y);
             
      assign Y = S ? A : B;           
+     
 endmodule
