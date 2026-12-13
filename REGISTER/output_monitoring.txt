@@ -1,0 +1,16 @@
+Time=0     | clk=0 | d=0 | q=x
+Time=2000  | clk=0 | d=a | q=x
+Time=5000  | clk=1 | d=a | q=a
+Time=10000 | clk=0 | d=a | q=a
+Time=12000 | clk=0 | d=5 | q=a
+Time=15000 | clk=1 | d=5 | q=5
+Time=20000 | clk=0 | d=5 | q=5
+Time=22000 | clk=0 | d=f | q=5
+Time=25000 | clk=1 | d=f | q=f
+Time=30000 | clk=0 | d=f | q=f
+Time=32000 | clk=0 | d=3 | q=f
+Time=35000 | clk=1 | d=3 | q=3
+Time=40000 | clk=0 | d=3 | q=3
+Time=42000 | clk=0 | d=9 | q=3
+Time=45000 | clk=1 | d=9 | q=9
+Time=50000 | clk=0 | d=9 | q=9
