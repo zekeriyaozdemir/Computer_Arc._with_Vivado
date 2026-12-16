@@ -1,0 +1,7 @@
+Time=     0 | D_in=00 | Q_out=xx
+Time=  2000 | D_in=11 | Q_out=xx
+Time=  5000 | D_in=11 | Q_out=11
+Time= 12000 | D_in=ff | Q_out=11
+Time= 15000 | D_in=ff | Q_out=ff
+Time= 22000 | D_in=aa | Q_out=ff
+Time= 25000 | D_in=aa | Q_out=aa
