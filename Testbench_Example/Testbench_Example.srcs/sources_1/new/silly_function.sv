@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 
-module sillyFunction(input logic a,b,c,
+module sillyfunction(input logic a,b,c,
                      output logic k,l,m,
                      output logic y);
     
